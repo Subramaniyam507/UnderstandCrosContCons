@@ -1,0 +1,8 @@
+{
+"CONSUMPTION_PRODUCT":{
+    "target": {
+        "object": "PRODUCERNAMESPACE_PRODUCT",
+         "schema.configure":"CrossHDIContainerProducer-db/schema"
+    }
+}
+}
